@@ -1526,6 +1526,20 @@ html[dir="rtl"] .hero-sub {
   }
   .head-tools {
     gap: 10px;
+    margin-inline-start: auto;
+  }
+  .filters {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  .filters > .field:first-child {
+    grid-column: 1 / -1;
+  }
+  .filters > .count {
+    grid-column: 1 / -1;
+    align-items: flex-start;
+    text-align: start;
+    padding-bottom: 0;
   }
 } /* dark theme: night gallery - near-black page, monochrome hero plate, rules-only surfaces */
 html[data-theme="dark"] .site-head {
